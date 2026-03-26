@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: #F2EFE8; /* Cream/Beige */
+    --color-primary: #1B3E32; /* Forest Green */
+    --color-surface: #FFFFFF;
+    --color-white: #FFFFFF;
+    --color-accent: #37B376;
+    
+    --slate-50: #F8FAF8;
+    --slate-100: #E9EDEA;
+    --slate-200: #D0D8D4;
+    --slate-300: #A8B8B0;
+    --slate-400: #7C9588;
+    --slate-500: #587365;
+    --slate-600: #42584D;
+    --slate-700: #34473E;
+    --slate-800: #293831;
+    --slate-900: #19221D;
+  }
+
+  .dark {
+    --color-background: #090E0C;
+    --color-primary: #10B981; /* Soft emerald-500 instead of bright neon */
+    --color-surface: #131A17;
+    --color-white: #FFFFFF; /* MUST BE WHITE to fix `text-white` disappearing on dark elements */
+    --color-accent: #059669; /* emerald-600 for a subdued chart element */
+  }
+
+  body {
+    @apply bg-background text-slate-800 font-sans antialiased transition-colors duration-300;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-primary;
+  }
+
+  .font-mono-numbers {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+}
+
+html {
+  font-family: 'Inter', system-ui, sans-serif;
+}
